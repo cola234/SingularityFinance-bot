@@ -1,3 +1,5 @@
+
+
 # SingularityFinance 自动任务脚本
 
 这个脚本用于自动化执行 SingularityFinance 任务。
@@ -16,7 +18,7 @@
 1. 确保系统已安装 Node.js
 
 2. 克隆仓库：
-git clone项目到本地
+git clone https://github.com/cola234/SingularityFinance-bot.git
 
 3. 安装依赖：
 npm install
@@ -43,4 +45,3 @@ node index.js
 - 脚本全开源且运行在本地，使用风险自负
 - 建议使用新钱包，因使用造成的损失作者不承担责任
 - 根据硬件情况调整运行参数，避免过度消耗系统资源
-
